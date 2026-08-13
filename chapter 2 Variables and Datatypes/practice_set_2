@@ -1,0 +1,41 @@
+# write a python program to add two number
+# a = 10
+# b = 20
+# print("the sum of a and b is" ,a+b)
+
+# write a python program to find remainder when a number is divided by 2
+
+# a = input("enter your number ")
+# a =int(a)
+# print("the remainer is" , a/2)
+
+# check the type of the variable assignd using input function
+
+# a = 45
+# b = input("enter your age")
+
+# print(type(a))
+# print(type(b))
+
+# use comparison operators to find out whether a given variable 'a' is greater than 'b' or not 
+        #   take a = 34  and b 80
+
+# A = 34
+# B = 80
+# print(A>B)
+# print(A<B)
+
+
+# write a python program to find average of two numbers entered by user
+ 
+# a = input("enter your first number ")
+# b = input("enter your second number ")
+# a = int(a)
+# b = int(b)
+# print("the average of given two number is", (a+b)/2)
+
+#  write a python program to calculate square of a number entered by the user.
+
+a = input("enter the side of a square ")
+a = int(a)
+print("the area of square is ", a*a)

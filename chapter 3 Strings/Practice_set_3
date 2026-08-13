@@ -1,0 +1,40 @@
+# WRITE A PYTHON PROGRAM TO DISPLAY A USER ENTERED NAME FOLLOWED BY Good Afternoon using input() function
+
+# name = input("enter your name \n")
+# print("good afternoon, " + name )
+
+# WRITE A PROGRAM TO FILL IN A LETTER TEMPLATE GIVEN BELOW WITH NAME AND DATE
+                #   letter = ''' dear <|name|>,
+                #                  you are selected !
+                #                   <|date|> '''
+
+# letter = ''' dear <|name|>,
+
+#              you are selected !
+            
+#             Date:    <|date|> '''
+
+# name = input("enter your name\n")
+# date = input("enter date\n")
+# letter = letter.replace("<|name|>",name)
+# letter = letter.replace("<|date|>",date)
+# print(letter)
+
+# WRITE A PROGRAM TO DETECT DOUBLE SPACES IN A STRING
+
+# st ="this is double spaces  string"
+# doubleSpaces = st.find("  ")
+# print(doubleSpaces)
+
+# REPLACE DOUBLE SPACES WITH SINGLE SPACES
+
+# st ="this is double spaces  string"
+# st = st.replace("  "," ")
+# print(st)
+
+# WRITE A PROGRAM TO FORMAT THE FOLLOWING LETTER USING ESCAPE SEQUENCE CHARACTERS
+#          Letter = "dear Monu,this python course is nice. thanks!"
+
+# Letter = "dear Monu,this python course is nice. thanks!"
+# formatted_letter ="dear Monu,\n\tthis python course is nice.\n thanks!"
+# print(formatted_letter)
