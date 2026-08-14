@@ -63,16 +63,24 @@
 
 # check a triangle is acute , right or obtuse
 
-angle = input("enter a angle: ")
-degree = int(angle)
+angleA = int(input("enter a angleA: "))
+angleB = int(input("enter a angleB: "))
+angleC = int(input("enter a angleC: "))
 
-if degree < 90:
-    if degree == 90:
-        print("acute angled triangle")
-    else:
+if (angleA + angleB + angleC == 180):
+# right angled triangle
+
+    if (angleA == 90 or angleB == 90 or angleC == 90):
         print("right angled triangle")
-    
+
+# obtuse angled triangle
+    if (angleA > 90 or angleB > 90 or angleC > 90):
+        print("obtuse angled triangle")
+
+# acute angled 
+    if (angleA < 90 and angleB < 90 and angleC < 90):
+        print("acute angled triangle")
 else:
-    print("obtused angled triangle")
+    print("cannot a triangle form")
 
 
