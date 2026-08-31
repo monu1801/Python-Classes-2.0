@@ -82,18 +82,47 @@
 
 # reverse a list
 
-num = [1,2,3,4,5]
+# num = [1,2,3,4,5]
 
-# method 1
+# # method 1
 
-# new = []
+# # new = []
+
+# # for i in num:
+# #     new.insert(0,i)
+
+# # print(new)
+
+# # method 2
+
+# print(num[::-1])
+
+# find the largest number
+
+# lis = [1,8,3,4,5,7]
+# largest = lis[0]
+# for i in lis:
+#     if i > largest:
+#         largest = i
+# print(largest)
+
+# find largest and second largest number
+
+# num = [1 , 10 , 4 , 20]
+
+# largest = num[0]
+# second_largest = num[0]
 
 # for i in num:
-#     new.insert(0,i)
+#     if i > largest:
+#         largest = i
 
-# print(new)
+# print(largest)
 
-# method 2
+# for i in num:
+#     if (i > second_largest and i != largest):
+#         second_largest = i
+    
+# print(second_largest)
 
-print(num[::-1])
 
