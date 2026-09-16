@@ -40,7 +40,7 @@
 
 # print(ans)
 
-## factorial of a number 
+## factorial of a number ------------------------
 
 # num = int(input("enter a number : "))
 # ans = 1
@@ -55,7 +55,7 @@
 
 # print(c)
 
-## sum of even number
+## sum of even number ---------------
 
 # sum = 0
 # for i in range(1,101):
@@ -123,7 +123,7 @@
 # else:
 #     print("not a armstrong number")
 
-#ascending order without using sort or sorted
+#ascending order without using sort or sorted ---------------------
 
 # lis = [2, 3, 5, 2, 7, 77]
 
@@ -143,7 +143,7 @@
 
 # print(lis)
 
-#ascending order without using sort or sorted
+#ascending order without using sort or sorted -----------------------
 
 lis = [ 2 ,3 , 5, 2 ,7 ,77]
 
@@ -155,7 +155,7 @@ for i in range(0 , len(lis)):
             lis[j] = temp
 print(lis)
 
-# fibonacci number
+# fibonacci number -----------------------
 
 # len = 10
 

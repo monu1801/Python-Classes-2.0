@@ -12,14 +12,14 @@
 #     if i % 7 == 0:
 #         print(i)
 
-# find a factoial of 5!
+# find a factoial of 5!    ------------------
 
 # ans = 1
 # for i in range(1, 6):
 #     ans = ans * i
 # print(ans)
 
-# for i in range(250,501):
+# for i in range(250,501): ----------------
 #     if i % 7 == 0:
 #         print(i) 
 
