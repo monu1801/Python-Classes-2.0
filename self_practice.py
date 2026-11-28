@@ -240,3 +240,9 @@
 #     print("not a armstrang number")
 
 
+a = 5
+
+a = 9
+
+print(a)
+print(a)
